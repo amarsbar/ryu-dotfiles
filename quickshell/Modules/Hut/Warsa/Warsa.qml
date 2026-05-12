@@ -2,7 +2,6 @@
  https://git.safallama.com.np/ashborn/warsa [check here for the Warsa Module]
  */
 pragma ComponentBehavior: Bound
-import Warsa
 import QtQuick
 import qs.Services.Theme
 
@@ -16,9 +15,8 @@ Item {
         id: eventsDb
         Component.onCompleted: eventsDb.init()
     }
-    Warsa {
+    WarsaModel {
         id: calendar
-        Component.onCompleted: calendar.setToday()
     }
 
     Rectangle {

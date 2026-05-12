@@ -1,5 +1,4 @@
 pragma ComponentBehavior: Bound
-import Clipsh
 import QtQuick
 import QtQuick.Controls
 import qs.Services.Theme
@@ -55,7 +54,7 @@ Item {
         }
     }
 
-    Clipsh {
+    ClipshModel {
         id: clipsh
 
         Component.onCompleted: fetchHistory()
